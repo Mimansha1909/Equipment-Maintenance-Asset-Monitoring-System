@@ -1,133 +1,179 @@
 # Equipment Maintenance & Asset Monitoring System
 
-A full-stack web application built using **React (Vite) for frontend** and **FastAPI/Flask-style Python backend (structured with models, schemas, CRUD, and database layer)** to manage and monitor equipment maintenance and asset status efficiently.
-
-The system uses a **SQLite database (asset_monitoring.db)** for persistent storage.
+A full-stack Equipment Maintenance & Asset Monitoring System developed as an industrial asset management solution. The application enables users to register equipment, monitor operational status, manage maintenance schedules, and generate maintenance reports through a clean and responsive dashboard.
 
 ---
 
-## 🚀 Project Overview
+## Features
 
-This system is designed to digitize equipment and asset tracking in organizations by providing:
-
-- Centralized asset management
-- Maintenance tracking
-- Structured database storage
-- Clean and interactive UI
-- API-based communication between frontend and backend
-
----
-
-## 🏗️ Architecture
-
-Frontend (React + Vite)
-        ↓
-REST API Calls
-        ↓
-Backend (Python)
-        ↓
-SQLite Database (asset_monitoring.db)
+- Add new equipment
+- View all registered equipment
+- Edit equipment information
+- Delete equipment
+- Search equipment by ID, name, or location
+- Equipment status tracking
+    - Operational
+    - Maintenance Due
+    - Under Repair
+- Maintenance dashboard
+- Reports page
+- Responsive modern UI
+- REST API using FastAPI
+- SQLite database
 
 ---
 
-## ✨ Features
-
-- Add new equipment/asset records  
-- View all assets in dashboard format  
-- Update asset status (Active / Under Maintenance / Faulty)  
-- Maintain structured maintenance records  
-- CRUD operations for assets  
-- API-based communication between frontend & backend  
-- Responsive React UI  
-
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
-- React (Vite)
-- JavaScript (ES6+)
-- HTML
+
+- React.js
+- Vite
+- Axios
 - CSS
 
 ### Backend
-- Python
-- CRUD layer (crud.py)
-- Pydantic Schemas (schemas.py)
-- Database layer (database.py)
-- Models (models.py)
-- Main API (main.py)
 
-### Database
-- SQLite (`asset_monitoring.db`)
+- FastAPI
+- SQLAlchemy ORM
+- SQLite
+- Uvicorn
 
 ---
 
-## 📁 Project Structure
-Equipment-Maintenance-Asset-Monitoring-System/
-│
-├── backend/
-│ ├── init.py
-│ ├── main.py
-│ ├── crud.py
-│ ├── models.py
-│ ├── schemas.py
-│ ├── database.py
-│ ├── asset_monitoring.db
-│ └── requirements.txt
-│
-├── frontend/
-│ ├── src/
-│ │ ├── components/
-│ │ ├── App.jsx
-│ │ ├── main.jsx
-│ │ ├── App.css
-│ │ ├── index.css
-│ │
-│ ├── index.html
-│ ├── package.json
-│ ├── package-lock.json
-│ ├── vite.config.js
-│ └── .gitignore
-│
-├── README.md
+## Project Structure
 
+```
+Equipment-Maintenance-Asset-Monitoring-System
+│
+├── backend
+│   ├── main.py
+│   ├── crud.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── database.py
+│   ├── requirements.txt
+│   └── asset_monitoring.db
+│
+├── frontend
+│   ├── src
+│   ├── public
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
 
 ---
 
-## ⚙️ How to Run the Project
+## Installation
 
-### 1. Clone Repository
-bash
-git clone https://github.com/Mimansha1909/Equipment-Maintenance-Asset-Monitoring-System.git
+### Clone Repository
+
+```bash
+git clone https://github.com/yourusername/Equipment-Maintenance-Asset-Monitoring-System.git
+
 cd Equipment-Maintenance-Asset-Monitoring-System
-2. Backend Setup
+```
+
+---
+
+## Backend Setup
+
+```bash
 cd backend
+
+python -m venv venv
+
+# Windows
+venv\Scripts\activate
+
 pip install -r requirements.txt
-python main.py
-3. Frontend Setup
+
+uvicorn main:app --reload
+```
+
+Backend runs on:
+
+```
+http://127.0.0.1:8000
+```
+
+Swagger Documentation:
+
+```
+http://127.0.0.1:8000/docs
+```
+
+---
+
+## Frontend Setup
+
+```bash
 cd frontend
+
 npm install
+
 npm run dev
-🔄 System Workflow
-React frontend loads UI
-User performs CRUD operations
-API requests sent to backend
-Backend processes logic via CRUD layer
-Data stored/retrieved from SQLite database
-UI updates dynamically
-🔮 Future Improvements
-Authentication (Admin / Technician roles)
-Role-based access control
-Migration from SQLite to PostgreSQL/MySQL
-Real-time updates
-Deployment (Vercel + Render / AWS)
-Analytics dashboard for maintenance trends
-👨‍💻 Author
+```
 
-Mimansha Chauhan
+Frontend runs on:
+
+```
+http://localhost:5173
+```
+
+---
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| GET | /equipment | Get all equipment |
+| GET | /equipment/{id} | Get equipment by ID |
+| POST | /equipment | Add equipment |
+| PUT | /equipment/{id} | Update equipment |
+| DELETE | /equipment/{id} | Delete equipment |
+
+---
+
+## Screens
+
+- Dashboard
+- Equipment List
+- Add Equipment
+- Maintenance
+- Reports
+
+---
+
+## Sample Equipment Status
+
+- Operational
+- Maintenance Due
+- Under Repair
+
+---
+
+## Future Improvements
+
+- User Authentication
+- Email maintenance reminders
+- Equipment image upload
+- Maintenance history logs
+- PDF report generation
+- Charts and analytics dashboard
+- PostgreSQL/MySQL support
+- Role-based access control
+
+---
+
+## Author
+
+**Mimansha Chauhan**
+
+B.Tech Computer Engineering
+
+Graphic Era Hill University
+
 GitHub: https://github.com/Mimansha1909
-
-📜 License
-
-This project is for educational and internship purposes only.
