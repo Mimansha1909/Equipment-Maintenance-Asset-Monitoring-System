@@ -1,17 +1,25 @@
 # Equipment Maintenance & Asset Monitoring System
 
-A full-stack web application designed to manage and monitor equipment maintenance activities and asset status efficiently. The system helps in tracking assets, scheduling maintenance, and improving operational efficiency by reducing downtime.
+## 📌 Problem Statement
+In industrial environments, managing equipment maintenance manually often leads to delays, unexpected failures, and inefficient tracking. This system is designed to digitize and streamline asset monitoring and maintenance scheduling to improve operational efficiency and reduce downtime.
 
 ---
 
-## 🚀 Features
+## 🚀 Project Overview
+The Equipment Maintenance & Asset Monitoring System is a full-stack web application that enables organizations to track equipment status, schedule maintenance activities, and maintain a centralized record of all assets.
 
-- Add and manage equipment/asset details
-- Track equipment status (Active / Under Maintenance / Faulty)
-- Schedule maintenance activities
-- View maintenance history
-- Simple dashboard for monitoring assets
-- Search and filter equipment records
+It provides a simple dashboard to monitor equipment health and ensure timely maintenance actions.
+
+---
+
+## ✨ Key Features
+
+- Add and manage equipment/asset records  
+- Track asset status (Active / Under Maintenance / Faulty)  
+- Schedule maintenance tasks  
+- Maintain complete maintenance history  
+- Search and filter equipment data  
+- Simple monitoring dashboard  
 
 ---
 
@@ -25,10 +33,11 @@ A full-stack web application designed to manage and monitor equipment maintenanc
 **Backend:**
 - Python (Flask)
 
-**Others:**
-- REST APIs
-- JSON
-- Git & GitHub
+**Concepts Used:**
+- REST API design  
+- CRUD operations  
+- JSON data handling  
+- Client-server architecture  
 
 ---
 
@@ -39,13 +48,11 @@ Equipment-Maintenance-Asset-Monitoring-System/
 │ ├── app.py
 │ ├── routes/
 │ ├── models/
-│ └── (other backend files)
 │
 ├── frontend/
 │ ├── index.html
 │ ├── src/
 │ ├── styles/
-│ └── (frontend assets)
 │
 ├── README.md
 └── .gitignore
@@ -53,9 +60,9 @@ Equipment-Maintenance-Asset-Monitoring-System/
 
 ---
 
-## ⚙️ How to Run the Project
+## ⚙️ How to Run This Project
 
-### 1. Clone the repository
+### 1. Clone Repository
 bash
 git clone https://github.com/Mimansha1909/Equipment-Maintenance-Asset-Monitoring-System.git
 cd Equipment-Maintenance-Asset-Monitoring-System
@@ -65,15 +72,15 @@ pip install flask
 python app.py
 3. Frontend Setup
 
-Just open index.html in a browser OR use Live Server (VS Code extension).
+Open index.html in browser or use Live Server.
 
 🔄 System Workflow
 User adds equipment details
-System stores asset data
-Maintenance tasks are scheduled
-Status updates (Active / Maintenance / Faulty)
-Dashboard reflects current system state
-🔮 Future Improvements
+System stores asset information
+Maintenance schedules are created
+Status is updated in real-time
+Dashboard displays current system state
+🔮 Future Enhancements
 User authentication (Admin / Worker roles)
 Database integration (MySQL / MongoDB)
 Real-time notifications
@@ -86,4 +93,4 @@ GitHub: https://github.com/Mimansha1909
 
 📜 License
 
-This project is for educational and internship purposes only.
+This project is for educational and internship purposes.
