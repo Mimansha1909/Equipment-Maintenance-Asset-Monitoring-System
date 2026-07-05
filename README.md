@@ -56,7 +56,7 @@ Equipment-Maintenance-Asset-Monitoring-System/
 ## ⚙️ How to Run the Project
 
 ### 1. Clone the repository
-```bash
+bash
 git clone https://github.com/Mimansha1909/Equipment-Maintenance-Asset-Monitoring-System.git
 cd Equipment-Maintenance-Asset-Monitoring-System
 2. Backend Setup
